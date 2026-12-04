@@ -2,6 +2,10 @@
 
 A Node.js wallet API with a React web page. Accounts hold balances in paise. Transfers are refused when the sender does not have enough money. The demo creates 12-digit account numbers and a distinct fictional IFSC for each account; these are not real bank details.
 
+## Demo video
+
+[Watch the Wallet demo](<https://github.com/Harikka/wallet-service/releases/download/wallet-demo/Wallet.Demo.mp4>) (57.5 MB).
+
 ## Run
 
 Install Node.js 18 or newer. In this folder, run:
